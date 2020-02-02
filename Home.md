@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+# Macau School 使用說明
